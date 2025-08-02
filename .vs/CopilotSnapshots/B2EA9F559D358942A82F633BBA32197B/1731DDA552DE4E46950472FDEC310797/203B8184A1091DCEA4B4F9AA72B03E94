@@ -1,0 +1,29 @@
+﻿using GedgetHub1.Data;
+using GedgetHub1.Model;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+namespace GedgetHub1.Controller
+{
+    public class AdminLoginController
+    {
+        private static readonly List<User> Users = new List<User>
+        {
+            new User { UserId = 1, Email = "admin@gadgethub.com", Password = "admin123", Name = "Admin User", UserType = UserType.Admin },
+            new User { UserId = 2, Email = "customer@gadgethub.com", Password = "customer123", Name = "Demo Customer", UserType = UserType.Customer },
+            new User { UserId = 3, Email = "distributor@gadgethub.com", Password = "distributor123", Name = "Demo Distributor", UserType = UserType.Distributor }
+        };
+
+        public User Login(string email, string password)
+        {
+            return Users.FirstOrDefault(u => u.Email.Equals(email, StringComparison.OrdinalIgnoreCase) 
+                                        && u.Password == password);
+        }
+
+        public static User GetUserById(int userId)
+        {
+            return Users.FirstOrDefault(u => u.UserId == userId);
+        }
+    }
+}

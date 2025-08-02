@@ -1,0 +1,96 @@
+﻿namespace ClientApp
+{
+    partial class AdminDashboard
+    {
+        private System.Windows.Forms.DataGridView dgvRequests;
+        private System.Windows.Forms.Button btnForwardToDistributor;
+        private System.Windows.Forms.DataGridView dgvQuotations;
+        private System.Windows.Forms.Button btnForwardToCustomer;
+        private System.Windows.Forms.Button btnLogout;
+
+        private void InitializeComponent()
+        {
+            this.dgvRequests = new System.Windows.Forms.DataGridView();
+            this.btnForwardToDistributor = new System.Windows.Forms.Button();
+            this.dgvQuotations = new System.Windows.Forms.DataGridView();
+            this.btnForwardToCustomer = new System.Windows.Forms.Button();
+            this.btnLogout = new System.Windows.Forms.Button();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvRequests)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvQuotations)).BeginInit();
+            this.SuspendLayout();
+            // 
+            // dgvRequests
+            // 
+            this.dgvRequests.AllowUserToAddRows = false;
+            this.dgvRequests.AllowUserToDeleteRows = false;
+            this.dgvRequests.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgvRequests.Location = new System.Drawing.Point(20, 20);
+            this.dgvRequests.MultiSelect = false;
+            this.dgvRequests.Name = "dgvRequests";
+            this.dgvRequests.ReadOnly = true;
+            this.dgvRequests.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvRequests.Size = new System.Drawing.Size(540, 120);
+            this.dgvRequests.TabIndex = 0;
+            // 
+            // btnForwardToDistributor
+            // 
+            this.btnForwardToDistributor.Location = new System.Drawing.Point(20, 150);
+            this.btnForwardToDistributor.Name = "btnForwardToDistributor";
+            this.btnForwardToDistributor.Size = new System.Drawing.Size(200, 27);
+            this.btnForwardToDistributor.TabIndex = 1;
+            this.btnForwardToDistributor.Text = "Forward Request to Distributor";
+            this.btnForwardToDistributor.UseVisualStyleBackColor = true;
+            this.btnForwardToDistributor.Click += new System.EventHandler(this.btnForwardToDistributor_Click);
+            // 
+            // dgvQuotations
+            // 
+            this.dgvQuotations.AllowUserToAddRows = false;
+            this.dgvQuotations.AllowUserToDeleteRows = false;
+            this.dgvQuotations.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgvQuotations.Location = new System.Drawing.Point(20, 190);
+            this.dgvQuotations.MultiSelect = false;
+            this.dgvQuotations.Name = "dgvQuotations";
+            this.dgvQuotations.ReadOnly = true;
+            this.dgvQuotations.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvQuotations.Size = new System.Drawing.Size(540, 120);
+            this.dgvQuotations.TabIndex = 2;
+            // 
+            // btnForwardToCustomer
+            // 
+            this.btnForwardToCustomer.Location = new System.Drawing.Point(20, 320);
+            this.btnForwardToCustomer.Name = "btnForwardToCustomer";
+            this.btnForwardToCustomer.Size = new System.Drawing.Size(200, 27);
+            this.btnForwardToCustomer.TabIndex = 3;
+            this.btnForwardToCustomer.Text = "Forward Quotation to Customer";
+            this.btnForwardToCustomer.UseVisualStyleBackColor = true;
+            this.btnForwardToCustomer.Click += new System.EventHandler(this.btnForwardToCustomer_Click);
+            // 
+            // btnLogout
+            // 
+            this.btnLogout.Location = new System.Drawing.Point(480, 335);
+            this.btnLogout.Name = "btnLogout";
+            this.btnLogout.Size = new System.Drawing.Size(80, 27);
+            this.btnLogout.TabIndex = 4;
+            this.btnLogout.Text = "Logout";
+            this.btnLogout.UseVisualStyleBackColor = true;
+            this.btnLogout.Click += new System.EventHandler(this.btnLogout_Click);
+            // 
+            // AdminDashboard
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(600, 370);
+            this.Controls.Add(this.dgvRequests);
+            this.Controls.Add(this.btnForwardToDistributor);
+            this.Controls.Add(this.dgvQuotations);
+            this.Controls.Add(this.btnForwardToCustomer);
+            this.Controls.Add(this.btnLogout);
+            this.Name = "AdminDashboard";
+            this.Text = "Admin Dashboard";
+            this.Load += new System.EventHandler(this.AdminDashboard_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.dgvRequests)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvQuotations)).EndInit();
+            this.ResumeLayout(false);
+        }
+    }
+}

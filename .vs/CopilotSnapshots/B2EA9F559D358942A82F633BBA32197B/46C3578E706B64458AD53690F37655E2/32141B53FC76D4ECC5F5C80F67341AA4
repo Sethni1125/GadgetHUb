@@ -1,0 +1,11 @@
+﻿namespace ClientApp
+{
+    partial class AdminDashboard
+    {
+        private void InitializeComponent()
+        {
+            this.Text = "Admin Dashboard";
+            this.ClientSize = new System.Drawing.Size(600, 400);
+        }
+    }
+}

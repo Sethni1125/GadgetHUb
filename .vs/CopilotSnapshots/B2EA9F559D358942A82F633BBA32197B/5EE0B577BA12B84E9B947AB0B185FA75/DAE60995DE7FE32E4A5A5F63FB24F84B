@@ -1,0 +1,125 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Drawing;
+using System.Windows.Forms;
+using ClientApp.Service;
+
+namespace ClientApp
+{
+    public partial class AdminDashboard : Form
+    {
+        private GadgetHubServiceProxy _service = new GadgetHubServiceProxy();
+
+        public AdminDashboard()
+        {
+            InitializeComponent();
+            ApplyTheme();
+        }
+
+        private void ApplyTheme()
+        {
+            this.BackColor = Color.White;
+            this.Font = new Font("Segoe UI", 10F);
+            foreach (Control control in this.Controls)
+            {
+                if (control is Button btn)
+                {
+                    btn.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+                    btn.BackColor = Color.FromArgb(30, 60, 114);
+                    btn.ForeColor = Color.White;
+                    btn.FlatStyle = FlatStyle.Flat;
+                    btn.FlatAppearance.BorderSize = 0;
+                    btn.Cursor = Cursors.Hand;
+                }
+                else if (control is Label lbl)
+                {
+                    lbl.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+                    lbl.ForeColor = Color.FromArgb(30, 60, 114);
+                }
+            }
+            dgvRequests.BackgroundColor = Color.White;
+            dgvRequests.DefaultCellStyle.BackColor = Color.White;
+            dgvRequests.DefaultCellStyle.ForeColor = Color.FromArgb(30, 60, 114);
+            dgvRequests.ColumnHeadersDefaultCellStyle.BackColor = Color.FromArgb(94, 148, 255);
+            dgvRequests.ColumnHeadersDefaultCellStyle.ForeColor = Color.White;
+            dgvRequests.EnableHeadersVisualStyles = false;
+            dgvQuotations.BackgroundColor = Color.White;
+            dgvQuotations.DefaultCellStyle.BackColor = Color.White;
+            dgvQuotations.DefaultCellStyle.ForeColor = Color.FromArgb(30, 60, 114);
+            dgvQuotations.ColumnHeadersDefaultCellStyle.BackColor = Color.FromArgb(94, 148, 255);
+            dgvQuotations.ColumnHeadersDefaultCellStyle.ForeColor = Color.White;
+            dgvQuotations.EnableHeadersVisualStyles = false;
+        }
+
+        private void AdminDashboard_Load(object sender, EventArgs e)
+        {
+            RefreshData();
+        }
+
+        private void RefreshData()
+        {
+            dgvRequests.DataSource = null;
+            dgvRequests.DataSource = _service.GetQuotationRequests();
+            dgvQuotations.DataSource = null;
+            dgvQuotations.DataSource = _service.GetQuotationsForAdmin();
+        }
+
+        private void btnForwardToDistributor_Click(object sender, EventArgs e)
+        {
+            if (dgvRequests.SelectedRows.Count == 0)
+            {
+                MessageBox.Show("Please select a request.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+            var request = dgvRequests.SelectedRows[0].DataBoundItem as QuotationRequest;
+            if (request == null)
+            {
+                MessageBox.Show("Invalid request selection.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+            bool success = _service.ForwardRequestToDistributor(request.RequestId);
+            if (success)
+            {
+                MessageBox.Show("Request forwarded to distributor!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                RefreshData();
+            }
+            else
+            {
+                MessageBox.Show("Failed to forward request.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void btnForwardToCustomer_Click(object sender, EventArgs e)
+        {
+            if (dgvQuotations.SelectedRows.Count == 0)
+            {
+                MessageBox.Show("Please select a quotation.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+            var quotation = dgvQuotations.SelectedRows[0].DataBoundItem as Quotation;
+            if (quotation == null)
+            {
+                MessageBox.Show("Invalid quotation selection.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+            bool success = _service.ForwardQuotationToCustomer(quotation.QuotationId);
+            if (success)
+            {
+                MessageBox.Show("Quotation forwarded to customer!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                RefreshData();
+            }
+            else
+            {
+                MessageBox.Show("Failed to forward quotation.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void btnLogout_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            var loginForm = new AdminLoginForm();
+            loginForm.ShowDialog();
+            this.Close();
+        }
+    }
+}

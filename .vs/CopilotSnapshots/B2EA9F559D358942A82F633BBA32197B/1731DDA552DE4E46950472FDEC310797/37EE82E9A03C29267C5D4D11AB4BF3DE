@@ -1,0 +1,57 @@
+﻿using GedgetHub1.Controller;
+using GedgetHub1.Model;
+using System.Collections.Generic;
+using System.Web.Services;
+
+namespace GedgetHub1
+{
+    [WebService(Namespace = "http://tempuri.org/")]
+    [WebServiceBinding(ConformsTo = WsiProfiles.BasicProfile1_1)]
+    [System.ComponentModel.ToolboxItem(false)]
+    public class Gadgethubservise : System.Web.Services.WebService
+    {
+        private readonly AdminLoginController loginController = new AdminLoginController();
+        private readonly CartController cartController = new CartController();
+        private readonly OrderController orderController = new OrderController();
+        private readonly QuotationController quotationController = new QuotationController();
+
+        [WebMethod]
+        public User Login(string email, string password)
+        {
+            return loginController.Login(email, password);
+        }
+
+        // --- Cart ---
+        [WebMethod]
+        public int AddToCart(CartItem cartItem)
+        {
+            return cartController.AddToCart(cartItem);
+        }
+
+        [WebMethod]
+        public List<CartItem> GetCartByCustomer(int customerId)
+        {
+            return cartController.GetCartByCustomer(customerId);
+        }
+
+        // --- Order ---
+        [WebMethod]
+        public int PlaceOrder(Order order, List<OrderItem> items)
+        {
+            return orderController.PlaceOrder(order, items);
+        }
+
+        // --- Quotation ---
+        [WebMethod]
+        public int SendQuotation(Quotation quotation)
+        {
+            return quotationController.SendQuotation(quotation);
+        }
+
+        [WebMethod]
+        public List<Quotation> GetQuotationsByRequestId(int requestId)
+        {
+            return quotationController.GetQuotationsByRequestId(requestId);
+        }
+    }
+}

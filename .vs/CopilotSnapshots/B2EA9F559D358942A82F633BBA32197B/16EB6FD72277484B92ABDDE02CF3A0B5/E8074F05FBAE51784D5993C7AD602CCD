@@ -1,0 +1,154 @@
+﻿using System;
+using System.Drawing;
+using System.Drawing.Drawing2D;
+using System.Windows.Forms;
+using ClientApp.Service;
+
+namespace ClientApp
+{
+    public partial class AdminLoginForm : Form
+    {
+        private readonly GadgetHubServiceProxy _service;
+        private bool loginInProgress = false;
+
+        public AdminLoginForm()
+        {
+            InitializeComponent();
+            CustomizeComponents();
+            _service = new GadgetHubServiceProxy();
+        }
+
+        private void CustomizeComponents()
+        {
+            this.BackColor = Color.White;
+            this.FormBorderStyle = FormBorderStyle.None;
+            this.StartPosition = FormStartPosition.CenterScreen;
+            this.Region = System.Drawing.Region.FromHrgn(CreateRoundRectRgn(0, 0, Width, Height, 20, 20));
+
+            foreach (Control control in this.Controls)
+            {
+                if (control is Button btn)
+                {
+                    btn.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+                    btn.BackColor = Color.FromArgb(30, 60, 114);
+                    btn.ForeColor = Color.White;
+                    btn.FlatStyle = FlatStyle.Flat;
+                    btn.FlatAppearance.BorderSize = 0;
+                    btn.Cursor = Cursors.Hand;
+                    btn.MouseEnter += (s, e) => btn.BackColor = Color.FromArgb(94, 148, 255);
+                    btn.MouseLeave += (s, e) => btn.BackColor = Color.FromArgb(30, 60, 114);
+                }
+                else if (control is Label lbl)
+                {
+                    lbl.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+                    lbl.ForeColor = Color.FromArgb(30, 60, 114);
+                }
+                else if (control is TextBox tb)
+                {
+                    tb.Font = new Font("Segoe UI", 10F);
+                    tb.BackColor = Color.White;
+                    tb.ForeColor = Color.FromArgb(30, 60, 114);
+                    tb.BorderStyle = BorderStyle.FixedSingle;
+                }
+            }
+        }
+
+        protected override void OnPaint(PaintEventArgs e)
+        {
+            base.OnPaint(e);
+            // Drop shadow
+            using (GraphicsPath path = new GraphicsPath())
+            {
+                path.AddEllipse(-20, Height - 40, Width + 40, 60);
+                using (PathGradientBrush brush = new PathGradientBrush(path))
+                {
+                    brush.CenterColor = Color.FromArgb(40, 30, 60, 114);
+                    brush.SurroundColors = new[] { Color.Transparent };
+                    e.Graphics.FillPath(brush, path);
+                }
+            }
+        }
+
+        [System.Runtime.InteropServices.DllImport("Gdi32.dll", EntryPoint = "CreateRoundRectRgn")]
+        private static extern IntPtr CreateRoundRectRgn(int nLeftRect, int nTopRect, int nRightRect, int nBottomRect, int nWidthEllipse, int nHeightEllipse);
+
+        private void btnLogin_Click(object sender, EventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(txtUsername.Text) || string.IsNullOrWhiteSpace(txtPassword.Text))
+            {
+                MessageBox.Show("Please enter both username and password.", "Validation Error",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            loginInProgress = true;
+            btnLogin.Text = "Logging in...";
+            btnLogin.Enabled = false;
+
+            try
+            {
+                var user = _service.Login(txtUsername.Text, txtPassword.Text);
+                if (user != null)
+                {
+                    Form dashboard = null;
+                    switch (user.UserType)
+                    {
+                        case UserType.Admin:
+                            dashboard = new AdminDashboard();
+                            break;
+                        case UserType.Customer:
+                            dashboard = new CustomerDashboard();
+                            break;
+                        case UserType.Distributor:
+                            dashboard = new DistributorDashboard();
+                            break;
+                    }
+                    if (dashboard != null)
+                    {
+                        this.Hide();
+                        dashboard.ShowDialog();
+                        this.Close();
+                    }
+                }
+                else
+                {
+                    MessageBox.Show("Invalid username or password!", "Login Failed",
+                        MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"An error occurred: {ex.Message}", "Error",
+                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+            finally
+            {
+                loginInProgress = false;
+                btnLogin.Text = "Login";
+                btnLogin.Enabled = true;
+            }
+        }
+
+        private void btnClose_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+
+        // Enable form dragging
+        private Point lastPoint;
+
+        private void AdminLoginForm_MouseDown(object sender, MouseEventArgs e)
+        {
+            lastPoint = new Point(e.X, e.Y);
+        }
+
+        private void AdminLoginForm_MouseMove(object sender, MouseEventArgs e)
+        {
+            if (e.Button == MouseButtons.Left)
+            {
+                this.Left += e.X - lastPoint.X;
+                this.Top += e.Y - lastPoint.Y;
+            }
+        }
+    }
+}

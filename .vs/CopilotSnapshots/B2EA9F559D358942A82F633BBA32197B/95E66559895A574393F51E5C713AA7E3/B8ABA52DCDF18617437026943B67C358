@@ -1,0 +1,80 @@
+﻿using System;
+using System.Windows.Forms;
+using ClientApp.Service;
+
+namespace ClientApp
+{
+    public partial class DistributorDashboard : Form
+    {
+        private GadgetHubServiceProxy _service = new GadgetHubServiceProxy();
+        private int _distributorId = 3; // Demo distributor
+
+        public DistributorDashboard()
+        {
+            InitializeComponent();
+        }
+
+        private void DistributorDashboard_Load(object sender, EventArgs e)
+        {
+            RefreshData();
+        }
+
+        private void RefreshData()
+        {
+            dgvRequests.DataSource = null;
+            dgvRequests.DataSource = _service.GetDistributorRequests();
+        }
+
+        private void btnSendQuotation_Click(object sender, EventArgs e)
+        {
+            if (dgvRequests.SelectedRows.Count == 0)
+            {
+                MessageBox.Show("Please select a request.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+            var request = dgvRequests.SelectedRows[0].DataBoundItem as QuotationRequest;
+            if (request == null)
+            {
+                MessageBox.Show("Invalid request selection.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+            if (!decimal.TryParse(txtPrice.Text, out decimal price) || price <= 0)
+            {
+                MessageBox.Show("Enter valid price per item.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+            if (!int.TryParse(txtAvailableQty.Text, out int availableQty) || availableQty <= 0)
+            {
+                MessageBox.Show("Enter valid available quantity.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+            if (!int.TryParse(txtDeliveryDays.Text, out int deliveryDays) || deliveryDays <= 0)
+            {
+                MessageBox.Show("Enter valid delivery days.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+            if (!decimal.TryParse(txtDeliveryFee.Text, out decimal deliveryFee) || deliveryFee < 0)
+            {
+                MessageBox.Show("Enter valid delivery fee.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+            bool success = _service.SendQuotation(request.RequestId, _distributorId, price, availableQty, deliveryDays, deliveryFee);
+            if (success)
+            {
+                MessageBox.Show("Quotation sent to admin!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                RefreshData();
+            }
+            else
+            {
+                MessageBox.Show("Failed to send quotation.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void btnLogout_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            var loginForm = new AdminLoginForm();
+            loginForm.Show();
+        }
+    }
+}}

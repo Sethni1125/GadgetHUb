@@ -1,0 +1,65 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Windows.Forms;
+using ClientApp.Service;
+
+namespace ClientApp
+{
+    public partial class CustomerDashboard : Form
+    {
+        private GadgetHubServiceProxy _service = new GadgetHubServiceProxy();
+        private List<Product> _products;
+
+        public CustomerDashboard()
+        {
+            InitializeComponent();
+        }
+
+        private void CustomerDashboard_Load(object sender, EventArgs e)
+        {
+            // Load products (stubbed for demo)
+            _products = _service.GetProducts();
+            dgvProducts.DataSource = _products;
+        }
+
+        private void btnRequestQuotation_Click(object sender, EventArgs e)
+        {
+            if (dgvProducts.SelectedRows.Count == 0)
+            {
+                MessageBox.Show("Please select a product.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+            if (!int.TryParse(txtQuantity.Text, out int quantity) || quantity <= 0)
+            {
+                MessageBox.Show("Please enter a valid quantity.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+            var product = dgvProducts.SelectedRows[0].DataBoundItem as Product;
+            if (product == null)
+            {
+                MessageBox.Show("Invalid product selection.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+            // Request quotation (stubbed for demo)
+            bool success = _service.RequestQuotation(product.ProductId, quantity);
+            if (success)
+            {
+                MessageBox.Show("Quotation request sent!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
+            else
+            {
+                MessageBox.Show("Failed to send quotation request.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+    }
+
+    // Stub product model for demo
+    public class Product
+    {
+        public int ProductId { get; set; }
+        public string ProductName { get; set; }
+        public string Description { get; set; }
+        public decimal Price { get; set; }
+        public int Stock { get; set; }
+    }
+}

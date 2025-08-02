@@ -1,0 +1,11 @@
+C:\Users\METHNI\source\repos\GedgetHub1\ClientApp\bin\Debug\ClientApp.exe.config
+C:\Users\METHNI\source\repos\GedgetHub1\ClientApp\bin\Debug\ClientApp.exe
+C:\Users\METHNI\source\repos\GedgetHub1\ClientApp\bin\Debug\ClientApp.pdb
+C:\Users\METHNI\source\repos\GedgetHub1\ClientApp\obj\Debug\ClientApp.csproj.AssemblyReference.cache
+C:\Users\METHNI\source\repos\GedgetHub1\ClientApp\obj\Debug\ClientApp.Properties.Resources.resources
+C:\Users\METHNI\source\repos\GedgetHub1\ClientApp\obj\Debug\ClientApp.csproj.GenerateResource.cache
+C:\Users\METHNI\source\repos\GedgetHub1\ClientApp\obj\Debug\ClientApp.csproj.CoreCompileInputs.cache
+C:\Users\METHNI\source\repos\GedgetHub1\ClientApp\obj\Debug\ClientApp.exe
+C:\Users\METHNI\source\repos\GedgetHub1\ClientApp\obj\Debug\ClientApp.pdb
+C:\Users\METHNI\source\repos\GedgetHub1\ClientApp\obj\Debug\ClientApp.exe.config
+C:\Users\METHNI\source\repos\GedgetHub1\ClientApp\obj\Debug\ClientApp.AdminLoginForm.resources

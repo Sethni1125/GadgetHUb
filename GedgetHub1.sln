@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GedgetHub1", "GedgetHub1\GedgetHub1.csproj", "{484424E3-B399-4F60-869C-E9B1DDA25C5F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClientApp", "ClientApp\ClientApp.csproj", "{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}"
+	ProjectSection(ProjectDependencies) = postProject
+		{484424E3-B399-4F60-869C-E9B1DDA25C5F} = {484424E3-B399-4F60-869C-E9B1DDA25C5F}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{484424E3-B399-4F60-869C-E9B1DDA25C5F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{484424E3-B399-4F60-869C-E9B1DDA25C5F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{484424E3-B399-4F60-869C-E9B1DDA25C5F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{484424E3-B399-4F60-869C-E9B1DDA25C5F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2FDC3F11-A076-47DB-82B1-F4F1B63AB531}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,165 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Drawing;
+using System.Drawing.Drawing2D;
+using System.Windows.Forms;
+using ClientApp.Service;
+
+namespace ClientApp
+{
+    public partial class CustomerDashboard : Form
+    {
+        private GadgetHubServiceProxy _service = new GadgetHubServiceProxy();
+        private List<Product> _products;
+        private int _customerId = 2; // Demo customer
+        private Panel panelHeader;
+        private Label lblTitle;
+
+        public CustomerDashboard()
+        {
+            InitializeComponent();
+            ApplyTheme();
+            AddHeader();
+        }
+
+        private void AddHeader()
+        {
+            panelHeader = new Panel
+            {
+                BackColor = Color.FromArgb(30, 60, 114),
+                Size = new Size(this.Width, 60),
+                Location = new Point(0, 0)
+            };
+            lblTitle = new Label
+            {
+                Text = "Customer Dashboard",
+                Font = new Font("Segoe UI", 16F, FontStyle.Bold),
+                ForeColor = Color.White,
+                AutoSize = true,
+                Location = new Point(20, 15)
+            };
+            panelHeader.Controls.Add(lblTitle);
+            this.Controls.Add(panelHeader);
+            panelHeader.BringToFront();
+        }
+
+        private void ApplyTheme()
+        {
+            this.BackColor = Color.White;
+            this.Font = new Font("Segoe UI", 10F);
+            this.Region = System.Drawing.Region.FromHrgn(CreateRoundRectRgn(0, 0, Width, Height, 20, 20));
+            foreach (Control control in this.Controls)
+            {
+                if (control is Button btn)
+                {
+                    btn.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+                    btn.BackColor = Color.FromArgb(30, 60, 114);
+                    btn.ForeColor = Color.White;
+                    btn.FlatStyle = FlatStyle.Flat;
+                    btn.FlatAppearance.BorderSize = 0;
+                    btn.Cursor = Cursors.Hand;
+                    btn.MouseEnter += (s, e) => btn.BackColor = Color.FromArgb(94, 148, 255);
+                    btn.MouseLeave += (s, e) => btn.BackColor = Color.FromArgb(30, 60, 114);
+                }
+                else if (control is Label lbl)
+                {
+                    lbl.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+                    lbl.ForeColor = Color.FromArgb(30, 60, 114);
+                }
+                else if (control is TextBox tb)
+                {
+                    tb.Font = new Font("Segoe UI", 10F);
+                    tb.BackColor = Color.White;
+                    tb.ForeColor = Color.FromArgb(30, 60, 114);
+                    tb.BorderStyle = BorderStyle.FixedSingle;
+                }
+            }
+            dgvProducts.BackgroundColor = Color.White;
+            dgvProducts.DefaultCellStyle.BackColor = Color.White;
+            dgvProducts.DefaultCellStyle.ForeColor = Color.FromArgb(30, 60, 114);
+            dgvProducts.ColumnHeadersDefaultCellStyle.BackColor = Color.FromArgb(94, 148, 255);
+            dgvProducts.ColumnHeadersDefaultCellStyle.ForeColor = Color.White;
+            dgvProducts.EnableHeadersVisualStyles = false;
+            dgvQuotations.BackgroundColor = Color.White;
+            dgvQuotations.DefaultCellStyle.BackColor = Color.White;
+            dgvQuotations.DefaultCellStyle.ForeColor = Color.FromArgb(30, 60, 114);
+            dgvQuotations.ColumnHeadersDefaultCellStyle.BackColor = Color.FromArgb(94, 148, 255);
+            dgvQuotations.ColumnHeadersDefaultCellStyle.ForeColor = Color.White;
+            dgvQuotations.EnableHeadersVisualStyles = false;
+        }
+
+        protected override void OnPaint(PaintEventArgs e)
+        {
+            base.OnPaint(e);
+            // Drop shadow
+            using (GraphicsPath path = new GraphicsPath())
+            {
+                path.AddEllipse(-20, Height - 40, Width + 40, 60);
+                using (PathGradientBrush brush = new PathGradientBrush(path))
+                {
+                    brush.CenterColor = Color.FromArgb(40, 30, 60, 114);
+                    brush.SurroundColors = new[] { Color.Transparent };
+                    e.Graphics.FillPath(brush, path);
+                }
+            }
+        }
+
+        [System.Runtime.InteropServices.DllImport("Gdi32.dll", EntryPoint = "CreateRoundRectRgn")]
+        private static extern IntPtr CreateRoundRectRgn(int nLeftRect, int nTopRect, int nRightRect, int nBottomRect, int nWidthEllipse, int nHeightEllipse);
+
+        private void CustomerDashboard_Load(object sender, EventArgs e)
+        {
+            RefreshData();
+        }
+
+        private void RefreshData()
+        {
+            _products = _service.GetProducts();
+            dgvProducts.DataSource = null;
+            dgvProducts.DataSource = _products;
+            dgvProducts.Columns["ProductId"].Visible = false;
+            dgvProducts.Columns["Price"].Visible = false;
+            dgvProducts.Columns["Stock"].Visible = false;
+            dgvQuotations.DataSource = null;
+            dgvQuotations.DataSource = _service.GetQuotationsForCustomer(_customerId);
+        }
+
+        private void btnRequestQuotation_Click(object sender, EventArgs e)
+        {
+            if (dgvProducts.SelectedRows.Count == 0)
+            {
+                MessageBox.Show("Please select a product.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+            if (!int.TryParse(txtQuantity.Text, out int quantity) || quantity <= 0)
+            {
+                MessageBox.Show("Please enter a valid quantity.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+            var product = dgvProducts.SelectedRows[0].DataBoundItem as Product;
+            if (product == null)
+            {
+                MessageBox.Show("Invalid product selection.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+            bool success = _service.RequestQuotation(_customerId, product.ProductName, quantity);
+            if (success)
+            {
+                MessageBox.Show("Quotation request sent!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                RefreshData(); // Refresh after request
+            }
+            else
+            {
+                MessageBox.Show("Failed to send quotation request.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void btnLogout_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            var loginForm = new AdminLoginForm();
+            loginForm.ShowDialog();
+            this.Close();
+        }
+    }
+}

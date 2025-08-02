@@ -1,0 +1,77 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace ClientApp.Service
+{
+    public enum UserType
+    {
+        Admin,
+        Customer,
+        Distributor
+    }
+
+    public class User
+    {
+        public int UserId { get; set; }
+        public string Email { get; set; }
+        public string Name { get; set; }
+        public UserType UserType { get; set; }
+    }
+
+    public class Product
+    {
+        public int ProductId { get; set; }
+        public string ProductName { get; set; }
+        public string Description { get; set; }
+        public decimal Price { get; set; }
+        public int Stock { get; set; }
+    }
+
+    public class GadgetHubServiceProxy
+    {
+        private static readonly User[] Users = new User[]
+        {
+            new User { UserId = 1, Email = "admin@gadgethub.com", Name = "Admin User", UserType = UserType.Admin },
+            new User { UserId = 2, Email = "customer@gadgethub.com", Name = "Demo Customer", UserType = UserType.Customer },
+            new User { UserId = 3, Email = "distributor@gadgethub.com", Name = "Demo Distributor", UserType = UserType.Distributor }
+        };
+
+        private static readonly string[] Passwords = new string[]
+        {
+            "admin123",
+            "customer123",
+            "distributor123"
+        };
+
+        public User Login(string email, string password)
+        {
+            for (int i = 0; i < Users.Length; i++)
+            {
+                if (Users[i].Email.Equals(email, StringComparison.OrdinalIgnoreCase) && 
+                    Passwords[i] == password)
+                {
+                    return Users[i];
+                }
+            }
+            return null;
+        }
+
+        // Stub: Return demo products
+        public List<Product> GetProducts()
+        {
+            return new List<Product>
+            {
+                new Product { ProductId = 1, ProductName = "Laptop", Description = "High performance laptop", Price = 1200, Stock = 10 },
+                new Product { ProductId = 2, ProductName = "Smartphone", Description = "Latest model smartphone", Price = 800, Stock = 25 },
+                new Product { ProductId = 3, ProductName = "Headphones", Description = "Noise cancelling headphones", Price = 150, Stock = 50 }
+            };
+        }
+
+        // Stub: Simulate quotation request
+        public bool RequestQuotation(int productId, int quantity)
+        {
+            // Always succeed for demo
+            return true;
+        }
+    }
+}

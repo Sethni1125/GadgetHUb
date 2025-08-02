@@ -1,0 +1,86 @@
+﻿using System;
+using System.Windows.Forms;
+using ClientApp.Service;
+
+namespace ClientApp
+{
+    public partial class AdminDashboard : Form
+    {
+        private GadgetHubServiceProxy _service = new GadgetHubServiceProxy();
+
+        public AdminDashboard()
+        {
+            InitializeComponent();
+        }
+
+        private void AdminDashboard_Load(object sender, EventArgs e)
+        {
+            RefreshData();
+        }
+
+        private void RefreshData()
+        {
+            dgvRequests.DataSource = null;
+            dgvRequests.DataSource = _service.GetQuotationRequests();
+            dgvQuotations.DataSource = null;
+            dgvQuotations.DataSource = _service.GetQuotationsForAdmin();
+        }
+
+        private void btnForwardToDistributor_Click(object sender, EventArgs e)
+        {
+            if (dgvRequests.SelectedRows.Count == 0)
+            {
+                MessageBox.Show("Please select a request.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+            var request = dgvRequests.SelectedRows[0].DataBoundItem as QuotationRequest;
+            if (request == null)
+            {
+                MessageBox.Show("Invalid request selection.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+            bool success = _service.ForwardRequestToDistributor(request.RequestId);
+            if (success)
+            {
+                MessageBox.Show("Request forwarded to distributor!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                RefreshData();
+            }
+            else
+            {
+                MessageBox.Show("Failed to forward request.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void btnForwardToCustomer_Click(object sender, EventArgs e)
+        {
+            if (dgvQuotations.SelectedRows.Count == 0)
+            {
+                MessageBox.Show("Please select a quotation.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+            var quotation = dgvQuotations.SelectedRows[0].DataBoundItem as Quotation;
+            if (quotation == null)
+            {
+                MessageBox.Show("Invalid quotation selection.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+            bool success = _service.ForwardQuotationToCustomer(quotation.QuotationId);
+            if (success)
+            {
+                MessageBox.Show("Quotation forwarded to customer!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                RefreshData();
+            }
+            else
+            {
+                MessageBox.Show("Failed to forward quotation.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void btnLogout_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            var loginForm = new AdminLoginForm();
+            loginForm.Show();
+        }
+    }
+}}

@@ -1,0 +1,155 @@
+﻿using System;
+using System.Drawing;
+using System.Drawing.Drawing2D;
+using System.Windows.Forms;
+using ClientApp.Service;
+
+namespace ClientApp
+{
+    public partial class AdminLoginForm : Form
+    {
+        private readonly GadgetHubServiceProxy _service;
+        private bool loginInProgress = false;
+
+        public AdminLoginForm()
+        {
+            InitializeComponent();
+            CustomizeComponents();
+            _service = new GadgetHubServiceProxy();
+        }
+
+        private void CustomizeComponents()
+        {
+            // Blue and white theme
+            this.BackColor = Color.White;
+            this.FormBorderStyle = FormBorderStyle.None;
+            this.StartPosition = FormStartPosition.CenterScreen;
+
+            foreach (Control control in this.Controls)
+            {
+                if (control is TextBox tb)
+                {
+                    tb.Font = new Font("Segoe UI", 10F);
+                    tb.BorderStyle = BorderStyle.FixedSingle;
+                    tb.BackColor = Color.White;
+                    tb.ForeColor = Color.FromArgb(30, 60, 114);
+                }
+                else if (control is Label lbl)
+                {
+                    lbl.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+                    lbl.ForeColor = Color.FromArgb(30, 60, 114);
+                }
+                else if (control is Button btn)
+                {
+                    btn.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+                    btn.BackColor = Color.FromArgb(30, 60, 114);
+                    btn.ForeColor = Color.White;
+                    btn.FlatStyle = FlatStyle.Flat;
+                    btn.FlatAppearance.BorderSize = 0;
+                    btn.Cursor = Cursors.Hand;
+                }
+            }
+        }
+
+        protected override void OnPaint(PaintEventArgs e)
+        {
+            base.OnPaint(e);
+            // Blue gradient header
+            Rectangle headerRect = new Rectangle(0, 0, this.Width, 60);
+            using (LinearGradientBrush brush = new LinearGradientBrush(headerRect,
+                Color.FromArgb(30, 60, 114), Color.FromArgb(94, 148, 255), 0F))
+            {
+                e.Graphics.FillRectangle(brush, headerRect);
+            }
+            // White background for rest
+            using (SolidBrush brush = new SolidBrush(Color.White))
+            {
+                e.Graphics.FillRectangle(brush, new Rectangle(0, 60, this.Width, this.Height - 60));
+            }
+            // Rounded border
+            using (Pen pen = new Pen(Color.FromArgb(94, 148, 255), 2))
+            {
+                e.Graphics.DrawRectangle(pen, 1, 1, Width - 3, Height - 3);
+            }
+        }
+
+        private void btnLogin_Click(object sender, EventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(txtUsername.Text) || string.IsNullOrWhiteSpace(txtPassword.Text))
+            {
+                MessageBox.Show("Please enter both username and password.", "Validation Error",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            loginInProgress = true;
+            btnLogin.Text = "Logging in...";
+            btnLogin.Enabled = false;
+
+            try
+            {
+                var user = _service.Login(txtUsername.Text, txtPassword.Text);
+                if (user != null)
+                {
+                    Form dashboard = null;
+                    switch (user.UserType)
+                    {
+                        case UserType.Admin:
+                            dashboard = new AdminDashboard();
+                            break;
+                        case UserType.Customer:
+                            dashboard = new CustomerDashboard();
+                            break;
+                        case UserType.Distributor:
+                            dashboard = new DistributorDashboard();
+                            break;
+                    }
+                    if (dashboard != null)
+                    {
+                        this.Hide();
+                        dashboard.ShowDialog();
+                        this.Close();
+                    }
+                }
+                else
+                {
+                    MessageBox.Show("Invalid username or password!", "Login Failed",
+                        MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"An error occurred: {ex.Message}", "Error",
+                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+            finally
+            {
+                loginInProgress = false;
+                btnLogin.Text = "Login";
+                btnLogin.Enabled = true;
+            }
+        }
+
+        private void btnClose_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+
+        // Enable form dragging
+        private Point lastPoint;
+
+        private void AdminLoginForm_MouseDown(object sender, MouseEventArgs e)
+        {
+            lastPoint = new Point(e.X, e.Y);
+        }
+
+        private void AdminLoginForm_MouseMove(object sender, MouseEventArgs e)
+        {
+            if (e.Button == MouseButtons.Left)
+            {
+                this.Left += e.X - lastPoint.X;
+                this.Top += e.Y - lastPoint.Y;
+            }
+        }
+    }
+}

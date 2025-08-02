@@ -1,0 +1,592 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\clientapp\\admin login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\admin login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|c:\\users\\methni\\source\\repos\\gedgethub1\\clientapp\\distributordashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\distributordashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|c:\\users\\methni\\source\\repos\\gedgethub1\\clientapp\\customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\clientapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|c:\\users\\methni\\source\\repos\\gedgethub1\\clientapp\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\clientapp\\admin login.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\admin login.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|c:\\users\\methni\\source\\repos\\gedgethub1\\clientapp\\service\\gadgethubserviceproxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\service\\gadgethubserviceproxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\clientapp\\admin login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\admin login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\gedgethub1\\gadgethubservise.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|solutionrelative:gedgethub1\\gadgethubservise.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\gedgethub1\\model\\quotation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|solutionrelative:gedgethub1\\model\\quotation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\gedgethub1\\data\\dataaccesslayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|solutionrelative:gedgethub1\\data\\dataaccesslayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\gedgethub1\\model\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|solutionrelative:gedgethub1\\model\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\gedgethub1\\model\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|solutionrelative:gedgethub1\\model\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\gedgethub1\\model\\quotationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|solutionrelative:gedgethub1\\model\\quotationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\gedgethub1\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|solutionrelative:gedgethub1\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\gedgethub1\\model\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|solutionrelative:gedgethub1\\model\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\gedgethub1\\model\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|solutionrelative:gedgethub1\\model\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\gedgethub1\\model\\distributor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|solutionrelative:gedgethub1\\model\\distributor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\gedgethub1\\model\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|solutionrelative:gedgethub1\\model\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\gedgethub1\\controller\\quotationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|solutionrelative:gedgethub1\\controller\\quotationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\gedgethub1\\controller\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|solutionrelative:gedgethub1\\controller\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\gedgethub1\\controller\\distributorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|solutionrelative:gedgethub1\\controller\\distributorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\gedgethub1\\controller\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|solutionrelative:gedgethub1\\controller\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\gedgethub1\\controller\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|solutionrelative:gedgethub1\\controller\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\gedgethub1\\controller\\adminlogincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|solutionrelative:gedgethub1\\controller\\adminlogincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|c:\\users\\methni\\source\\repos\\gedgethub1\\clientapp\\admin login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\admin login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|c:\\users\\methni\\source\\repos\\gedgethub1\\clientapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|c:\\users\\methni\\source\\repos\\gedgethub1\\gedgethub1\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484424E3-B399-4F60-869C-E9B1DDA25C5F}|GedgetHub1\\GedgetHub1.csproj|solutionrelative:gedgethub1\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|c:\\users\\methni\\source\\repos\\gedgethub1\\clientapp\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|c:\\users\\methni\\source\\repos\\gedgethub1\\clientapp\\distributordashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\distributordashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|c:\\users\\methni\\source\\repos\\gedgethub1\\clientapp\\customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|c:\\users\\methni\\source\\repos\\gedgethub1\\clientapp\\distributordashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\distributordashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|c:\\users\\methni\\source\\repos\\gedgethub1\\clientapp\\admindashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\admindashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|c:\\users\\methni\\source\\repos\\gedgethub1\\clientapp\\customerdashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D94D3A94-4A0D-49BD-A611-8FC9CAB6E8AF}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\customerdashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DistributorDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\DistributorDashboard.cs",
+              "RelativeDocumentMoniker": "ClientApp\\DistributorDashboard.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\DistributorDashboard.cs [Design]",
+              "RelativeToolTip": "ClientApp\\DistributorDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T10:42:06.987Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\CustomerDashboard.cs",
+              "RelativeDocumentMoniker": "ClientApp\\CustomerDashboard.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\CustomerDashboard.cs [Design]",
+              "RelativeToolTip": "ClientApp\\CustomerDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T10:42:05.561Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "ClientApp\\AdminDashboard.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\AdminDashboard.cs [Design]",
+              "RelativeToolTip": "ClientApp\\AdminDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T10:42:00.79Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CustomerDashboard.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\CustomerDashboard.Designer.cs",
+              "RelativeDocumentMoniker": "ClientApp\\CustomerDashboard.Designer.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\CustomerDashboard.Designer.cs",
+              "RelativeToolTip": "ClientApp\\CustomerDashboard.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T09:57:10.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AdminDashboard.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\AdminDashboard.Designer.cs",
+              "RelativeDocumentMoniker": "ClientApp\\AdminDashboard.Designer.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\AdminDashboard.Designer.cs",
+              "RelativeToolTip": "ClientApp\\AdminDashboard.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T09:57:10.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DistributorDashboard.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\DistributorDashboard.Designer.cs",
+              "RelativeDocumentMoniker": "ClientApp\\DistributorDashboard.Designer.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\DistributorDashboard.Designer.cs",
+              "RelativeToolTip": "ClientApp\\DistributorDashboard.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T09:57:10.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CustomerDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\CustomerDashboard.cs",
+              "RelativeDocumentMoniker": "ClientApp\\CustomerDashboard.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\CustomerDashboard.cs",
+              "RelativeToolTip": "ClientApp\\CustomerDashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T09:55:55.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DistributorDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\DistributorDashboard.cs",
+              "RelativeDocumentMoniker": "ClientApp\\DistributorDashboard.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\DistributorDashboard.cs",
+              "RelativeToolTip": "ClientApp\\DistributorDashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T09:55:55.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AdminDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "ClientApp\\AdminDashboard.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\AdminDashboard.cs",
+              "RelativeToolTip": "ClientApp\\AdminDashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T09:55:55.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GadgetHubServiceProxy.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\Service\\GadgetHubServiceProxy.cs",
+              "RelativeDocumentMoniker": "ClientApp\\Service\\GadgetHubServiceProxy.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\Service\\GadgetHubServiceProxy.cs",
+              "RelativeToolTip": "ClientApp\\Service\\GadgetHubServiceProxy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T09:46:04.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Model\\User.cs",
+              "RelativeDocumentMoniker": "GedgetHub1\\Model\\User.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Model\\User.cs",
+              "RelativeToolTip": "GedgetHub1\\Model\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T09:43:36.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\Program.cs",
+              "RelativeDocumentMoniker": "ClientApp\\Program.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\Program.cs",
+              "RelativeToolTip": "ClientApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T09:33:40.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Admin Login.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\Admin Login.Designer.cs",
+              "RelativeDocumentMoniker": "ClientApp\\Admin Login.Designer.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\Admin Login.Designer.cs",
+              "RelativeToolTip": "ClientApp\\Admin Login.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T09:32:00.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\App.config",
+              "RelativeDocumentMoniker": "ClientApp\\App.config",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\App.config",
+              "RelativeToolTip": "ClientApp\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-02T07:22:04.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Admin Login.resx",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\Admin Login.resx",
+              "RelativeDocumentMoniker": "ClientApp\\Admin Login.resx",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\Admin Login.resx",
+              "RelativeToolTip": "ClientApp\\Admin Login.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-08-02T07:14:03.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Admin Login.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\Admin Login.cs",
+              "RelativeDocumentMoniker": "ClientApp\\Admin Login.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\Admin Login.cs",
+              "RelativeToolTip": "ClientApp\\Admin Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T06:27:36.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Admin Login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\Admin Login.cs",
+              "RelativeDocumentMoniker": "ClientApp\\Admin Login.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\ClientApp\\Admin Login.cs [Design]",
+              "RelativeToolTip": "ClientApp\\Admin Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T04:06:19.458Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Gadgethubservise.asmx.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Gadgethubservise.asmx.cs",
+              "RelativeDocumentMoniker": "GedgetHub1\\Gadgethubservise.asmx.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Gadgethubservise.asmx.cs",
+              "RelativeToolTip": "GedgetHub1\\Gadgethubservise.asmx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T16:40:56.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Model\\CartItem.cs",
+              "RelativeDocumentMoniker": "GedgetHub1\\Model\\CartItem.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Model\\CartItem.cs",
+              "RelativeToolTip": "GedgetHub1\\Model\\CartItem.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T10:14:18.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "QuotationController.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Controller\\QuotationController.cs",
+              "RelativeDocumentMoniker": "GedgetHub1\\Controller\\QuotationController.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Controller\\QuotationController.cs",
+              "RelativeToolTip": "GedgetHub1\\Controller\\QuotationController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAmwA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T10:08:42.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DistributorController.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Controller\\DistributorController.cs",
+              "RelativeDocumentMoniker": "GedgetHub1\\Controller\\DistributorController.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Controller\\DistributorController.cs",
+              "RelativeToolTip": "GedgetHub1\\Controller\\DistributorController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T10:07:50.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Controller\\OrderController.cs",
+              "RelativeDocumentMoniker": "GedgetHub1\\Controller\\OrderController.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Controller\\OrderController.cs",
+              "RelativeToolTip": "GedgetHub1\\Controller\\OrderController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T10:07:00.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Controller\\CartController.cs",
+              "RelativeDocumentMoniker": "GedgetHub1\\Controller\\CartController.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Controller\\CartController.cs",
+              "RelativeToolTip": "GedgetHub1\\Controller\\CartController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T10:03:53.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Controller\\CustomerController.cs",
+              "RelativeDocumentMoniker": "GedgetHub1\\Controller\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Controller\\CustomerController.cs",
+              "RelativeToolTip": "GedgetHub1\\Controller\\CustomerController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAwCAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T10:02:29.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AdminLoginController.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Controller\\AdminLoginController.cs",
+              "RelativeDocumentMoniker": "GedgetHub1\\Controller\\AdminLoginController.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Controller\\AdminLoginController.cs",
+              "RelativeToolTip": "GedgetHub1\\Controller\\AdminLoginController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T10:00:37.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Quotation.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Model\\Quotation.cs",
+              "RelativeDocumentMoniker": "GedgetHub1\\Model\\Quotation.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Model\\Quotation.cs",
+              "RelativeToolTip": "GedgetHub1\\Model\\Quotation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:52:29.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "QuotationRequest.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Model\\QuotationRequest.cs",
+              "RelativeDocumentMoniker": "GedgetHub1\\Model\\QuotationRequest.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Model\\QuotationRequest.cs",
+              "RelativeToolTip": "GedgetHub1\\Model\\QuotationRequest.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAmwA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:52:01.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Model\\OrderItem.cs",
+              "RelativeDocumentMoniker": "GedgetHub1\\Model\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Model\\OrderItem.cs",
+              "RelativeToolTip": "GedgetHub1\\Model\\OrderItem.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwBAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:51:34.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Model\\Order.cs",
+              "RelativeDocumentMoniker": "GedgetHub1\\Model\\Order.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Model\\Order.cs",
+              "RelativeToolTip": "GedgetHub1\\Model\\Order.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:50:53.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Model\\Cart.cs",
+              "RelativeDocumentMoniker": "GedgetHub1\\Model\\Cart.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Model\\Cart.cs",
+              "RelativeToolTip": "GedgetHub1\\Model\\Cart.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:50:23.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Model\\Product.cs",
+              "RelativeDocumentMoniker": "GedgetHub1\\Model\\Product.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Model\\Product.cs",
+              "RelativeToolTip": "GedgetHub1\\Model\\Product.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwBAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:49:37.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Distributor.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Model\\Distributor.cs",
+              "RelativeDocumentMoniker": "GedgetHub1\\Model\\Distributor.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Model\\Distributor.cs",
+              "RelativeToolTip": "GedgetHub1\\Model\\Distributor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:49:03.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Model\\Customer.cs",
+              "RelativeDocumentMoniker": "GedgetHub1\\Model\\Customer.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Model\\Customer.cs",
+              "RelativeToolTip": "GedgetHub1\\Model\\Customer.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAkwA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:48:25.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DataaccessLayer.cs",
+              "DocumentMoniker": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Data\\DataaccessLayer.cs",
+              "RelativeDocumentMoniker": "GedgetHub1\\Data\\DataaccessLayer.cs",
+              "ToolTip": "C:\\Users\\METHNI\\source\\repos\\GedgetHub1\\GedgetHub1\\Data\\DataaccessLayer.cs",
+              "RelativeToolTip": "GedgetHub1\\Data\\DataaccessLayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:35:53.759Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

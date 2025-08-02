@@ -1,0 +1,12 @@
+﻿using System.Windows.Forms;
+
+namespace ClientApp
+{
+    public partial class DistributorDashboard : Form
+    {
+        public DistributorDashboard()
+        {
+            InitializeComponent();
+        }
+    }
+}

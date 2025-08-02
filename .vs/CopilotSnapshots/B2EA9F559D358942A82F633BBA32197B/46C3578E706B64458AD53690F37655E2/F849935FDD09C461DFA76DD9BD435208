@@ -1,0 +1,93 @@
+﻿namespace ClientApp
+{
+    partial class CustomerDashboard
+    {
+        private System.Windows.Forms.DataGridView dgvProducts;
+        private System.Windows.Forms.Label lblQuantity;
+        private System.Windows.Forms.TextBox txtQuantity;
+        private System.Windows.Forms.Button btnRequestQuotation;
+        private System.Windows.Forms.DataGridView dgvQuotations;
+
+        private void InitializeComponent()
+        {
+            this.dgvProducts = new System.Windows.Forms.DataGridView();
+            this.lblQuantity = new System.Windows.Forms.Label();
+            this.txtQuantity = new System.Windows.Forms.TextBox();
+            this.btnRequestQuotation = new System.Windows.Forms.Button();
+            this.dgvQuotations = new System.Windows.Forms.DataGridView();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvProducts)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvQuotations)).BeginInit();
+            this.SuspendLayout();
+            // 
+            // dgvProducts
+            // 
+            this.dgvProducts.AllowUserToAddRows = false;
+            this.dgvProducts.AllowUserToDeleteRows = false;
+            this.dgvProducts.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgvProducts.Location = new System.Drawing.Point(20, 20);
+            this.dgvProducts.MultiSelect = false;
+            this.dgvProducts.Name = "dgvProducts";
+            this.dgvProducts.ReadOnly = true;
+            this.dgvProducts.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvProducts.Size = new System.Drawing.Size(540, 150);
+            this.dgvProducts.TabIndex = 0;
+            // 
+            // lblQuantity
+            // 
+            this.lblQuantity.AutoSize = true;
+            this.lblQuantity.Location = new System.Drawing.Point(20, 190);
+            this.lblQuantity.Name = "lblQuantity";
+            this.lblQuantity.Size = new System.Drawing.Size(52, 15);
+            this.lblQuantity.TabIndex = 1;
+            this.lblQuantity.Text = "Quantity:";
+            // 
+            // txtQuantity
+            // 
+            this.txtQuantity.Location = new System.Drawing.Point(80, 187);
+            this.txtQuantity.Name = "txtQuantity";
+            this.txtQuantity.Size = new System.Drawing.Size(100, 23);
+            this.txtQuantity.TabIndex = 2;
+            // 
+            // btnRequestQuotation
+            // 
+            this.btnRequestQuotation.Location = new System.Drawing.Point(200, 185);
+            this.btnRequestQuotation.Name = "btnRequestQuotation";
+            this.btnRequestQuotation.Size = new System.Drawing.Size(150, 27);
+            this.btnRequestQuotation.TabIndex = 3;
+            this.btnRequestQuotation.Text = "Request Quotation";
+            this.btnRequestQuotation.UseVisualStyleBackColor = true;
+            this.btnRequestQuotation.Click += new System.EventHandler(this.btnRequestQuotation_Click);
+            // 
+            // dgvQuotations
+            // 
+            this.dgvQuotations.AllowUserToAddRows = false;
+            this.dgvQuotations.AllowUserToDeleteRows = false;
+            this.dgvQuotations.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgvQuotations.Location = new System.Drawing.Point(20, 230);
+            this.dgvQuotations.MultiSelect = false;
+            this.dgvQuotations.Name = "dgvQuotations";
+            this.dgvQuotations.ReadOnly = true;
+            this.dgvQuotations.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvQuotations.Size = new System.Drawing.Size(540, 100);
+            this.dgvQuotations.TabIndex = 4;
+            // 
+            // CustomerDashboard
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(600, 350);
+            this.Controls.Add(this.dgvProducts);
+            this.Controls.Add(this.lblQuantity);
+            this.Controls.Add(this.txtQuantity);
+            this.Controls.Add(this.btnRequestQuotation);
+            this.Controls.Add(this.dgvQuotations);
+            this.Name = "CustomerDashboard";
+            this.Text = "Customer Dashboard";
+            this.Load += new System.EventHandler(this.CustomerDashboard_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.dgvProducts)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvQuotations)).EndInit();
+            this.ResumeLayout(false);
+            this.PerformLayout();
+        }
+    }
+}

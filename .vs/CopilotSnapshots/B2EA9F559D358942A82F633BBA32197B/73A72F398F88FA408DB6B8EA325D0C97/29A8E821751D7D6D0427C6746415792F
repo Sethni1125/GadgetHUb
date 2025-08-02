@@ -1,0 +1,141 @@
+﻿namespace ClientApp
+{
+    partial class DistributorDashboard
+    {
+        private System.Windows.Forms.DataGridView dgvRequests;
+        private System.Windows.Forms.Label lblPrice;
+        private System.Windows.Forms.TextBox txtPrice;
+        private System.Windows.Forms.Label lblAvailableQty;
+        private System.Windows.Forms.TextBox txtAvailableQty;
+        private System.Windows.Forms.Label lblDeliveryDays;
+        private System.Windows.Forms.TextBox txtDeliveryDays;
+        private System.Windows.Forms.Label lblDeliveryFee;
+        private System.Windows.Forms.TextBox txtDeliveryFee;
+        private System.Windows.Forms.Button btnSendQuotation;
+
+        private void InitializeComponent()
+        {
+            this.dgvRequests = new System.Windows.Forms.DataGridView();
+            this.lblPrice = new System.Windows.Forms.Label();
+            this.txtPrice = new System.Windows.Forms.TextBox();
+            this.lblAvailableQty = new System.Windows.Forms.Label();
+            this.txtAvailableQty = new System.Windows.Forms.TextBox();
+            this.lblDeliveryDays = new System.Windows.Forms.Label();
+            this.txtDeliveryDays = new System.Windows.Forms.TextBox();
+            this.lblDeliveryFee = new System.Windows.Forms.Label();
+            this.txtDeliveryFee = new System.Windows.Forms.TextBox();
+            this.btnSendQuotation = new System.Windows.Forms.Button();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvRequests)).BeginInit();
+            this.SuspendLayout();
+            // 
+            // dgvRequests
+            // 
+            this.dgvRequests.AllowUserToAddRows = false;
+            this.dgvRequests.AllowUserToDeleteRows = false;
+            this.dgvRequests.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgvRequests.Location = new System.Drawing.Point(20, 20);
+            this.dgvRequests.MultiSelect = false;
+            this.dgvRequests.Name = "dgvRequests";
+            this.dgvRequests.ReadOnly = true;
+            this.dgvRequests.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvRequests.Size = new System.Drawing.Size(540, 120);
+            this.dgvRequests.TabIndex = 0;
+            // 
+            // lblPrice
+            // 
+            this.lblPrice.AutoSize = true;
+            this.lblPrice.Location = new System.Drawing.Point(20, 160);
+            this.lblPrice.Name = "lblPrice";
+            this.lblPrice.Size = new System.Drawing.Size(70, 15);
+            this.lblPrice.TabIndex = 1;
+            this.lblPrice.Text = "Price/Item:";
+            // 
+            // txtPrice
+            // 
+            this.txtPrice.Location = new System.Drawing.Point(100, 157);
+            this.txtPrice.Name = "txtPrice";
+            this.txtPrice.Size = new System.Drawing.Size(100, 23);
+            this.txtPrice.TabIndex = 2;
+            // 
+            // lblAvailableQty
+            // 
+            this.lblAvailableQty.AutoSize = true;
+            this.lblAvailableQty.Location = new System.Drawing.Point(220, 160);
+            this.lblAvailableQty.Name = "lblAvailableQty";
+            this.lblAvailableQty.Size = new System.Drawing.Size(92, 15);
+            this.lblAvailableQty.TabIndex = 3;
+            this.lblAvailableQty.Text = "Available Qty:";
+            // 
+            // txtAvailableQty
+            // 
+            this.txtAvailableQty.Location = new System.Drawing.Point(320, 157);
+            this.txtAvailableQty.Name = "txtAvailableQty";
+            this.txtAvailableQty.Size = new System.Drawing.Size(100, 23);
+            this.txtAvailableQty.TabIndex = 4;
+            // 
+            // lblDeliveryDays
+            // 
+            this.lblDeliveryDays.AutoSize = true;
+            this.lblDeliveryDays.Location = new System.Drawing.Point(20, 200);
+            this.lblDeliveryDays.Name = "lblDeliveryDays";
+            this.lblDeliveryDays.Size = new System.Drawing.Size(84, 15);
+            this.lblDeliveryDays.TabIndex = 5;
+            this.lblDeliveryDays.Text = "Delivery Days:";
+            // 
+            // txtDeliveryDays
+            // 
+            this.txtDeliveryDays.Location = new System.Drawing.Point(110, 197);
+            this.txtDeliveryDays.Name = "txtDeliveryDays";
+            this.txtDeliveryDays.Size = new System.Drawing.Size(100, 23);
+            this.txtDeliveryDays.TabIndex = 6;
+            // 
+            // lblDeliveryFee
+            // 
+            this.lblDeliveryFee.AutoSize = true;
+            this.lblDeliveryFee.Location = new System.Drawing.Point(220, 200);
+            this.lblDeliveryFee.Name = "lblDeliveryFee";
+            this.lblDeliveryFee.Size = new System.Drawing.Size(77, 15);
+            this.lblDeliveryFee.TabIndex = 7;
+            this.lblDeliveryFee.Text = "Delivery Fee:";
+            // 
+            // txtDeliveryFee
+            // 
+            this.txtDeliveryFee.Location = new System.Drawing.Point(320, 197);
+            this.txtDeliveryFee.Name = "txtDeliveryFee";
+            this.txtDeliveryFee.Size = new System.Drawing.Size(100, 23);
+            this.txtDeliveryFee.TabIndex = 8;
+            // 
+            // btnSendQuotation
+            // 
+            this.btnSendQuotation.Location = new System.Drawing.Point(20, 240);
+            this.btnSendQuotation.Name = "btnSendQuotation";
+            this.btnSendQuotation.Size = new System.Drawing.Size(200, 27);
+            this.btnSendQuotation.TabIndex = 9;
+            this.btnSendQuotation.Text = "Send Quotation to Admin";
+            this.btnSendQuotation.UseVisualStyleBackColor = true;
+            this.btnSendQuotation.Click += new System.EventHandler(this.btnSendQuotation_Click);
+            // 
+            // DistributorDashboard
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(600, 290);
+            this.Controls.Add(this.dgvRequests);
+            this.Controls.Add(this.lblPrice);
+            this.Controls.Add(this.txtPrice);
+            this.Controls.Add(this.lblAvailableQty);
+            this.Controls.Add(this.txtAvailableQty);
+            this.Controls.Add(this.lblDeliveryDays);
+            this.Controls.Add(this.txtDeliveryDays);
+            this.Controls.Add(this.lblDeliveryFee);
+            this.Controls.Add(this.txtDeliveryFee);
+            this.Controls.Add(this.btnSendQuotation);
+            this.Name = "DistributorDashboard";
+            this.Text = "Distributor Dashboard";
+            this.Load += new System.EventHandler(this.DistributorDashboard_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.dgvRequests)).EndInit();
+            this.ResumeLayout(false);
+            this.PerformLayout();
+        }
+    }
+}
